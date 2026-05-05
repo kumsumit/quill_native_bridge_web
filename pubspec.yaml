@@ -1,0 +1,34 @@
+name: quill_native_bridge_web
+description: "Web platform implementation of quill_native_bridge"
+version: 0.0.2
+homepage: https://github.com/FlutterQuill/quill-native-bridge/tree/main/quill_native_bridge_web
+repository: https://github.com/FlutterQuill/quill-native-bridge/tree/main/quill_native_bridge_web
+issue_tracker: https://github.com/FlutterQuill/quill-native-bridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22platform-web%22
+documentation: https://github.com/FlutterQuill/quill-native-bridge/tree/main/quill_native_bridge_web
+topics: [clipboard, os-integration, quill-native-bridge, quill, flutter-quill]
+publish_to: none
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+  flutter: '>=3.41.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  web: ^1.1.1
+  quill_native_bridge_platform_interface:
+    git: https://github.com/kumsumit/quill_native_bridge_platform_interface.git
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    implements: quill_native_bridge
+    platforms:
+      web:
+        pluginClass: QuillNativeBridgeWeb
+        fileName: quill_native_bridge_web.dart
